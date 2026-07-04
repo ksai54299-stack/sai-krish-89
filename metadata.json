@@ -1,0 +1,10 @@
+{
+  "name": "Remix: KSAI Voice Assistant",
+  "description": "An interactive futuristic simulator and developer dashboard for the KSAI Voice Assistant mobile app, featuring biometric login, real speech-to-text recognition, intent parsing, and copyable Android Accessibility Service \u0026 iOS Siri Shortcuts code.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
